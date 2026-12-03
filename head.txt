@@ -1,40 +1,38 @@
-<!-- ⚠️ 請填寫：原本 head.php 是從資料庫抓 SEO，這裡要手動填入 title / description / keywords / 網址 -->
 <!--
-src: '',
-title: '',
-description: '',
-keyword: '',
-image: '',
+src: 'https://senyun.tw/',
+title: '昌益森藴｜科三門戶 4500坪森態都芯｜官網',
+description: '昌益森藴；科三門戶，4500坪森態都芯，公園首排綠建築，紀伊國屋書店選冊。電話：03-5717088',
+keyword: '昌益森藴,竹科買房,科三特區,紀伊國屋選冊,森態都芯',
+image: 'https://senyun.tw/og.jpg',
 -->
 
 <!-- 基本 SEO 設定 -->
-<title></title>
-<meta name="description" content="">
-<meta name="keywords" content="">
-<link rel="canonical" href="">
+<title>昌益森藴｜科三門戶 4500坪森態都芯｜官網</title>
+<meta name="description" content="昌益森藴；科三門戶，4500坪森態都芯，公園首排綠建築，紀伊國屋書店選冊。電話：03-5717088">
+<meta name="keywords" content="昌益森藴,竹科買房,科三特區,紀伊國屋選冊,森態都芯">
+<link rel="canonical" href="https://senyun.tw/">
 
 <!-- Open Graph (社群分享 / LINE / Facebook) -->
 <meta property="og:locale" content="zh_TW">
 <meta property="og:type" content="website">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
-<meta property="og:site_name" content="">
-<meta property="og:url" content="">
+<meta property="og:title" content="昌益森藴｜科三門戶 4500坪森態都芯｜官網">
+<meta property="og:description" content="昌益森藴；科三門戶，4500坪森態都芯，公園首排綠建築，紀伊國屋書店選冊。電話：03-5717088">
+<meta property="og:site_name" content="昌益森藴｜科三門戶 4500坪森態都芯｜官網">
+<meta property="og:url" content="https://senyun.tw/">
 
-<!-- 社群分享圖片 (LINE / FB 預覽圖)：public 放 og.png (1200x630) 後再打開
-<meta property="og:image" content="">
+<!-- 社群分享圖片 (LINE / FB 預覽圖) -->
+<meta property="og:image" content="https://senyun.tw/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="">
--->
+<meta property="og:image:alt" content="昌益森藴｜科三門戶 4500坪森態都芯｜官網">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="">
-<meta name="twitter:description" content="">
-<!-- <meta name="twitter:image" content=""> -->
+<meta name="twitter:title" content="昌益森藴｜科三門戶 4500坪森態都芯｜官網">
+<meta name="twitter:description" content="昌益森藴；科三門戶，4500坪森態都芯，公園首排綠建築，紀伊國屋書店選冊。電話：03-5717088">
+<meta name="twitter:image" content="https://senyun.tw/og.jpg">
 
 <!-- 結構化資料 / Schema.org -->
-<meta itemprop="name" content="">
-<meta itemprop="description" content="">
-<!-- <meta itemprop="image" content=""> -->
+<meta itemprop="name" content="昌益森藴｜科三門戶 4500坪森態都芯｜官網">
+<meta itemprop="description" content="昌益森藴；科三門戶，4500坪森態都芯，公園首排綠建築，紀伊國屋書店選冊。電話：03-5717088">
+<meta itemprop="image" content="https://senyun.tw/og.jpg">
