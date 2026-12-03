@@ -1,0 +1,40 @@
+<!-- ⚠️ 請填寫：原本 head.php 是從資料庫抓 SEO，這裡要手動填入 title / description / keywords / 網址 -->
+<!--
+src: '',
+title: '',
+description: '',
+keyword: '',
+image: '',
+-->
+
+<!-- 基本 SEO 設定 -->
+<title></title>
+<meta name="description" content="">
+<meta name="keywords" content="">
+<link rel="canonical" href="">
+
+<!-- Open Graph (社群分享 / LINE / Facebook) -->
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:title" content="">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="">
+<meta property="og:url" content="">
+
+<!-- 社群分享圖片 (LINE / FB 預覽圖)：public 放 og.png (1200x630) 後再打開
+<meta property="og:image" content="">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+-->
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="">
+<meta name="twitter:description" content="">
+<!-- <meta name="twitter:image" content=""> -->
+
+<!-- 結構化資料 / Schema.org -->
+<meta itemprop="name" content="">
+<meta itemprop="description" content="">
+<!-- <meta itemprop="image" content=""> -->
