@@ -45,7 +45,7 @@
       <div class="reserve-btn-wrap">
         <button
           class="reserve-btn"
-          @click="scrollTo('.s-contact')"
+          @click="scrollTo('.order')"
         >
           立即預約
         </button>
